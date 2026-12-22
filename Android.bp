@@ -13,6 +13,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
 // Install the prebuilt ST apk
 
 // ST Perf view prebuilt application
@@ -60,6 +64,28 @@ android_app_import {
         "androidx.window.extensions",
         "androidx.window.sidecar",
     ],
+    product_specific: true,
+
+}
+
+// ST Audio prebuilt application
+// Sources available in gerrit : android-brillo-mpu/app_staudio
+android_app_import {
+
+    name: "STAudio",
+    apk: "STAudio.apk",
+    certificate: "platform",
+    product_specific: true,
+
+}
+
+// ST Com prebuilt application
+// Sources available in gerrit : android-brillo-mpu/app_stcom
+android_app_import {
+
+    name: "STCom",
+    apk: "STCom.apk",
+    certificate: "platform",
     product_specific: true,
 
 }
